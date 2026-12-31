@@ -5,7 +5,7 @@
 <h1 align="center"> ✨ Hi, I'm Beyza! ✨ </h1>
 
 <p align="center">
-  <strong>Computer Programming Student @ Bartın University 🎓</strong><br>
+  <strong>Artificial Intelligence Operator @ Bartın University 🎓</strong><br>
   <em>Aspiring Game Developer & AI Enthusiast 🕹️</em>
 </p>
 
