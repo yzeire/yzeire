@@ -16,7 +16,7 @@
 ---
 
 ### 👩‍💻 About Me ⭐
-I am a dedicated **Computer Programming** student with a huge passion for the tech world. Everything about coding excites me, but I'm especially driven by the creative possibilities of software and AI. ✨
+I am a dedicated **Artificial Intelligence Operator** student with a huge passion for the tech world. Everything about coding excites me, but I'm especially driven by the creative possibilities of software and AI. ✨
 
 *   🎓 **Education:** Associate Degree in Computer Programming at Bartın University.
 *   🎮 **Future Goal:** Aspiring to work in the **Game Development** industry!
